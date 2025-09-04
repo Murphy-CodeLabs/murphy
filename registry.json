@@ -1387,6 +1387,40 @@
       ]
     },
     {
+      "name": "txn-error-fallback",
+      "type": "registry:block",
+      "title": "Fallback UI for failed transactions with retry and log support.",
+      "registryDependencies": [
+        "button"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/ui/murphy/Txn-Feedback/txn-error-fallback.tsx",
+          "type": "registry:file",
+          "target": "components/ui/murphy/Txn-Feedback/txn-error-fallback.tsx"
+        }
+      ]
+    },
+    {
+      "name": "txn-feedback-toast",
+      "type": "registry:block",
+      "title": "Toast component to display transaction status (loading, success, error).",
+      "registryDependencies": [
+        "toast"
+      ],
+      "dependencies": [
+        "sonner"
+      ],
+      "files": [
+        {
+          "path": "components/ui/murphy/Txn-Feedback/txn-feedback-toast.tsx",
+          "type": "registry:file",
+          "target": "components/ui/murphy/Txn-Feedback/txn-feedback-toast.tsx"
+        }
+      ]
+    },
+    {
       "name": "txn-list",
       "type": "registry:block",
       "title": "The TxnList component is a table of transactions with metadata.",
@@ -1409,6 +1443,22 @@
           "path": "lib/utils.ts",
           "type": "registry:file",
           "target": "lib/utils.ts"
+        }
+      ]
+    },
+    {
+      "name": "txn-retry-button",
+      "type": "registry:block",
+      "title": "A button component with built-in retry handling for transactions.",
+      "registryDependencies": [
+        "button"
+      ],
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/ui/murphy/Txn-Feedback/txn-retry-button.tsx",
+          "type": "registry:file",
+          "target": "components/ui/murphy/Txn-Feedback/txn-retry-button.tsx"
         }
       ]
     },
